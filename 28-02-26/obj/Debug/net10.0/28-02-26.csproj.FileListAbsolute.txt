@@ -1,0 +1,15 @@
+E:\Capgemini_Training\Capgemini Training\28-02-26\bin\Debug\net10.0\28-02-26.exe
+E:\Capgemini_Training\Capgemini Training\28-02-26\bin\Debug\net10.0\28-02-26.deps.json
+E:\Capgemini_Training\Capgemini Training\28-02-26\bin\Debug\net10.0\28-02-26.runtimeconfig.json
+E:\Capgemini_Training\Capgemini Training\28-02-26\bin\Debug\net10.0\28-02-26.dll
+E:\Capgemini_Training\Capgemini Training\28-02-26\bin\Debug\net10.0\28-02-26.pdb
+E:\Capgemini_Training\Capgemini Training\28-02-26\obj\Debug\net10.0\28-02-26.GeneratedMSBuildEditorConfig.editorconfig
+E:\Capgemini_Training\Capgemini Training\28-02-26\obj\Debug\net10.0\28-02-26.AssemblyInfoInputs.cache
+E:\Capgemini_Training\Capgemini Training\28-02-26\obj\Debug\net10.0\28-02-26.AssemblyInfo.cs
+E:\Capgemini_Training\Capgemini Training\28-02-26\obj\Debug\net10.0\28-02-26.csproj.CoreCompileInputs.cache
+E:\Capgemini_Training\Capgemini Training\28-02-26\obj\Debug\net10.0\28-02-26.sourcelink.json
+E:\Capgemini_Training\Capgemini Training\28-02-26\obj\Debug\net10.0\28-02-26.dll
+E:\Capgemini_Training\Capgemini Training\28-02-26\obj\Debug\net10.0\refint\28-02-26.dll
+E:\Capgemini_Training\Capgemini Training\28-02-26\obj\Debug\net10.0\28-02-26.pdb
+E:\Capgemini_Training\Capgemini Training\28-02-26\obj\Debug\net10.0\28-02-26.genruntimeconfig.cache
+E:\Capgemini_Training\Capgemini Training\28-02-26\obj\Debug\net10.0\ref\28-02-26.dll
